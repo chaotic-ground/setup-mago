@@ -51,8 +51,6 @@ jobs:
           header: pr-title-lint-error
           delete: true
 
-  # A change to the repository rather than the program can't be feat or fix: release-please reads
-  # the squash commit's title and would list it and bump the version.
   repository-only:
     runs-on: ubuntu-latest
     timeout-minutes: 10
