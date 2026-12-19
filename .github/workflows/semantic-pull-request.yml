@@ -50,3 +50,23 @@ jobs:
         with:
           header: pr-title-lint-error
           delete: true
+
+  repository-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pull-requests: read
+    steps:
+      - uses: chaotic-ground/repository-only-action@2a3cb3c255bac49452e21e09863137373e046d03  # v1.0.0
+        with:
+          paths: |
+            *.md
+            LICENSE
+            .github/*
+            .tf/*
+            .gitignore
+            .rumdl.toml
+            .typos.toml
+            .yamllint.yml
+            .release-please-config.json
+            .release-please-manifest.json
