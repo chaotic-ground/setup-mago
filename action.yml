@@ -1,6 +1,11 @@
 ---
-name: Setup mago
-description: Install the mago PHP toolchain without spending GitHub REST API calls.
+name: Setup mago (composite)
+description: >-
+  Install mago at the version composer.json or composer.lock asks for,
+  without spending GitHub REST API calls.
+branding:
+  icon: code
+  color: purple
 
 inputs:
   version:
