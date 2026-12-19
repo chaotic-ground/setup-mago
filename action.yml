@@ -1,6 +1,9 @@
 ---
-name: Setup mago
+name: Setup mago (composite)
 description: Install the mago PHP toolchain without spending GitHub REST API calls.
+branding:
+  icon: code
+  color: purple
 
 inputs:
   version:
