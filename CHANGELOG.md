@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/chaotic-ground/setup-mago/compare/v1.1.0...v1.1.1) (2026-12-19)
+
+
+### Bugfixes
+
+* rename action to Setup mago (composite) for Marketplace ([#27](https://github.com/chaotic-ground/setup-mago/issues/27)) ([38dc805](https://github.com/chaotic-ground/setup-mago/commit/38dc8052d8ade9f883ecf918773c74a49bd632aa))
+
 ## [1.1.0](https://github.com/chaotic-ground/setup-mago/compare/v1.0.0...v1.1.0) (2026-08-15)
 
 
